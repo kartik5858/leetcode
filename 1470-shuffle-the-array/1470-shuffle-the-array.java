@@ -6,7 +6,7 @@ class Solution {
             list.add(arr[i]);
             list2.add(arr[i+n]);
         }
-        for(int i = 0,j=0,k=0; i < arr.length && j < n && k < n; i++){
+        for(int i = 0,j=0,k=0; i < arr.length ; i++){
                 if(i%2==0){
                     arr[i] = list.get(j);
                     j++;
