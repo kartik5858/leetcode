@@ -11,7 +11,7 @@ class Solution {
                     arr[i] = list.get(j);
                     j++;
                 }
-                if(i%2 ==1){
+                else{
                     arr[i] = list2.get(k);
                     k++;
                 }
