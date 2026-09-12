@@ -4,9 +4,7 @@ class Solution {
         ArrayList<Integer> list2 = new ArrayList<>();
         for(int i = 0; i < n; i++){
             list.add(arr[i]);
-        }
-        for(int i = n; i < arr.length; i++){
-            list2.add(arr[i]);
+            list2.add(arr[i+n]);
         }
         for(int i = 0,j=0,k=0; i < arr.length && j < n && k < n; i++){
                 if(i%2==0){
