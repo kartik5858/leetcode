@@ -2,9 +2,11 @@ class Solution {
     public int repeatedNTimes(int[] nums) {
         HashSet<Integer> set = new HashSet<>();
         for(int i = 0; i < nums.length; i++){
-            if(!set.contains(nums[i])){
-                set.add(nums[i]);
-            }else
+            if(set.add(nums[i])){
+                
+            }
+
+            else
                 return nums[i];
         }
         return 5;
