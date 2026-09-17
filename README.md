@@ -56,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kartik5858/leetcode/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 <!---LeetCode Topics End-->
