@@ -7,10 +7,7 @@ class Solution {
                 c2++;
                 count = c2;
             }
-            
             sum+=count; 
-            
-            System.out.print(count+" ");
             count++;
         }
         return sum;
