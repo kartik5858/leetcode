@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik5858/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/kartik5858/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/kartik5858/leetcode/tree/master/0016-3sum-closest) |
+| [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 | [0896-monotonic-array](https://github.com/kartik5858/leetcode/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/kartik5858/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/kartik5858/leetcode/tree/master/0922-sort-array-by-parity-ii) |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
