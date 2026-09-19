@@ -13,7 +13,6 @@ class Solution {
             }else
                 break;
         }
-        
         for(int i = stop; i < size-1; i++){
             if(nums[i] == 1){
                 count = 0 ;
@@ -28,7 +27,6 @@ class Solution {
                     break;
                 }
             }
-            System.out.print(count+" ");
             if(count < k){
                 return false;
             }
