@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/kartik5858/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kartik5858/leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
+| [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/kartik5858/leetcode/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1470-shuffle-the-array](https://github.com/kartik5858/leetcode/tree/master/1470-shuffle-the-array) |
 | [1748-sum-of-unique-elements](https://github.com/kartik5858/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kartik5858/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
