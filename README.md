@@ -103,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/kartik5858/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/kartik5858/leetcode/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
