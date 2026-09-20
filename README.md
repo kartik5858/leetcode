@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik5858/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/kartik5858/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/kartik5858/leetcode/tree/master/0016-3sum-closest) |
+| [0066-plus-one](https://github.com/kartik5858/leetcode/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 | [0455-assign-cookies](https://github.com/kartik5858/leetcode/tree/master/0455-assign-cookies) |
 | [0896-monotonic-array](https://github.com/kartik5858/leetcode/tree/master/0896-monotonic-array) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/kartik5858/leetcode/tree/master/0066-plus-one) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 ## Bit Manipulation
