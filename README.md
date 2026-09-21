@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
+| [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 ## Quicksort
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
 ## Binary Indexed Tree
 |  |
