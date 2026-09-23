@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/kartik5858/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/kartik5858/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kartik5858/leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/kartik5858/leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/kartik5858/leetcode/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/kartik5858/leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
