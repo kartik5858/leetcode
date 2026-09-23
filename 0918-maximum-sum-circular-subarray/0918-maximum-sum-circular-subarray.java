@@ -12,7 +12,6 @@ class Solution {
             if(minsum > 0)
                 minsum = 0;
         }
-        System.out.print(max+" "+ min+" "+sum);
         if(sum==minsum)
             return max;
         return Math.max(max,(sum-min));
