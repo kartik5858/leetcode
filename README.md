@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/kartik5858/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kartik5858/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3833-count-dominant-indices](https://github.com/kartik5858/leetcode/tree/master/3833-count-dominant-indices) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kartik5858/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -130,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/kartik5858/leetcode/tree/master/0867-transpose-matrix) |
+## Enumeration
+|  |
+| ------- |
+| [3833-count-dominant-indices](https://github.com/kartik5858/leetcode/tree/master/3833-count-dominant-indices) |
 <!---LeetCode Topics End-->
