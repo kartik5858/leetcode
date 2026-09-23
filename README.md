@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kartik5858/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/kartik5858/leetcode/tree/master/0016-3sum-closest) |
 | [0048-rotate-image](https://github.com/kartik5858/leetcode/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/kartik5858/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/kartik5858/leetcode/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kartik5858/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik5858/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/kartik5858/leetcode/tree/master/0053-maximum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kartik5858/leetcode/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
 ## Binary Indexed Tree
