@@ -4,10 +4,15 @@ class Solution {
         for(int i = 0; i < nums.length; i++){
             sum+=nums[i];
             int n = nums[i];
-            while(n != 0){
-                sum2 += n%10;
-                n /= 10;
-            }
+            if(n >= 10 ){
+                while(n != 0){
+                    sum2 += n%10;
+                    n /= 10;
+                    }
+                }
+            else 
+                sum2 += n;
+            
         }
         return Math.abs(sum-sum2);
     }
