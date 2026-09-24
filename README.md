@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/kartik5858/leetcode/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/kartik5858/leetcode/tree/master/0503-next-greater-element-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/kartik5858/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0860-lemonade-change](https://github.com/kartik5858/leetcode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/kartik5858/leetcode/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/kartik5858/leetcode/tree/master/0896-monotonic-array) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik5858/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kartik5858/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0540-single-element-in-a-sorted-array](https://github.com/kartik5858/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kartik5858/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
