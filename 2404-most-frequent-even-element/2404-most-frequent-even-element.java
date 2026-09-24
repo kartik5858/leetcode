@@ -24,7 +24,6 @@ class Solution {
             }
             count2 = Math.max(count1,count2);
         }
-        System.out.print(list);
         return temp;
     }
 }
