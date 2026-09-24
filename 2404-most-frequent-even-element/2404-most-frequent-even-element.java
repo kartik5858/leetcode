@@ -13,8 +13,7 @@ class Solution {
         }
         Collections.sort(list);
         for(int i = 0; i < list.size(); i++){
-            if(!set.contains(list.get(i))){
-                set.add(list.get(i));
+            if(set.add(list.get(i))){
                 count1 = 1;
             }else
                 count1++;
