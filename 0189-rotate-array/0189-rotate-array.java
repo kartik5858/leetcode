@@ -11,8 +11,8 @@ class Solution {
             if(j < nums.length - k)
                 arr[i+k] = nums[j];
         }
-            for(int i = 0; i < nums.length; i++){
-                nums[i] = arr[i];
-            }
+        for(int i = 0; i < nums.length; i++){
+            nums[i] = arr[i];
+        }
     }
 }
