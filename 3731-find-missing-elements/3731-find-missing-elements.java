@@ -9,10 +9,9 @@ class Solution {
             set.add(nums[i]);
         }
         int[] arr = new int[(max-min+1)];
-        for(int i = 0; i < arr.length; i++ ){
-            arr[i] = i+min;
-        }
+    
         for(int i = 0; i < arr.length; i++){
+            arr[i] = i+min;
             if(!set.contains(arr[i])){
                 list.add(arr[i]);
             }
