@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kartik5858/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kartik5858/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/kartik5858/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/kartik5858/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/kartik5858/leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartik5858/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
@@ -190,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/kartik5858/leetcode/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
