@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kartik5858/leetcode/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kartik5858/leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/kartik5858/leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/kartik5858/leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/kartik5858/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/kartik5858/leetcode/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/kartik5858/leetcode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/kartik5858/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/kartik5858/leetcode/tree/master/0922-sort-array-by-parity-ii) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
 ## Quicksort
 |  |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kartik5858/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/kartik5858/leetcode/tree/master/0058-length-of-last-word) |
+| [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 ## Matrix
 |  |
 | ------- |
