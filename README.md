@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/kartik5858/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/kartik5858/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/kartik5858/leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
 ## Quicksort
 |  |
@@ -242,4 +244,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/kartik5858/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
