@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/kartik5858/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/kartik5858/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/kartik5858/leetcode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
 ## Quicksort
@@ -234,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/kartik5858/leetcode/tree/master/0169-majority-element) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
