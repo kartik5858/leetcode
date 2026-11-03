@@ -5,7 +5,7 @@ class Solution {
             max = Math.max(max,nums[i]);
         }
         for(int i = 0; i < nums.length; i++){
-            sum+=Math.abs(max-nums[i]);
+            sum+=max-nums[i];
         }
         return sum;
     }
