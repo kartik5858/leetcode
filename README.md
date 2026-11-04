@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/kartik5858/leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Quicksort
 |  |
 | ------- |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/kartik5858/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/kartik5858/leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kartik5858/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3833-count-dominant-indices](https://github.com/kartik5858/leetcode/tree/master/3833-count-dominant-indices) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/kartik5858/leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3979-maximum-valid-pair-sum](https://github.com/kartik5858/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Counting Sort
 |  |
