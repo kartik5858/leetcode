@@ -7,8 +7,8 @@ class Solution {
         s = s.toUpperCase();
         if(s.equals(word))
             return true;
-        String h = String.valueOf(s.charAt(0));
-        String p = s.substring(1, s.length());
+        String h = String.valueOf(word.charAt(0));
+        String p = s.substring(1, word.length());
         h = h.toUpperCase();
         p = p.toLowerCase();
         String res = h+p;
