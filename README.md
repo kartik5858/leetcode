@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/kartik5858/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartik5858/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0788-rotated-digits](https://github.com/kartik5858/leetcode/tree/master/0788-rotated-digits) |
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
 | [1512-number-of-good-pairs](https://github.com/kartik5858/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/kartik5858/leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/kartik5858/leetcode/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
+| [0788-rotated-digits](https://github.com/kartik5858/leetcode/tree/master/0788-rotated-digits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kartik5858/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
 | [1395-count-number-of-teams](https://github.com/kartik5858/leetcode/tree/master/1395-count-number-of-teams) |
