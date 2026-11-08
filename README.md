@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kartik5858/leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/kartik5858/leetcode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/kartik5858/leetcode/tree/master/0412-fizz-buzz) |
+| [0434-number-of-segments-in-a-string](https://github.com/kartik5858/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/kartik5858/leetcode/tree/master/0520-detect-capital) |
 ## Matrix
 |  |
