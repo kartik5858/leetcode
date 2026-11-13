@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/kartik5858/leetcode/tree/master/0007-reverse-integer) |
+| [0029-divide-two-integers](https://github.com/kartik5858/leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/kartik5858/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kartik5858/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/kartik5858/leetcode/tree/master/0069-sqrtx) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/kartik5858/leetcode/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/kartik5858/leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/kartik5858/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/kartik5858/leetcode/tree/master/0191-number-of-1-bits) |
