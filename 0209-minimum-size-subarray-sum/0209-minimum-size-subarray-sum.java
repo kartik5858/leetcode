@@ -5,7 +5,7 @@ class Solution {
        while(i<nums.length){
             if(sum < target){
                 sum+=nums[i];
-                i++;;
+                i++;
             }
             else if(sum >= target){
                 len = Math.min(len,i-left);
