@@ -8,8 +8,7 @@ class Solution {
                 i++;;
             }
             else if(sum >= target){
-                 len = Math.min(len,i-left);
-                System.out.println(sum);
+                len = Math.min(len,i-left);
                 sum-=nums[left];
                 left++;     
             }      
