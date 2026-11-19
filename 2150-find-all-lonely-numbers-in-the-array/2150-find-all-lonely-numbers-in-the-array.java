@@ -8,9 +8,7 @@ class Solution {
             map.put(num,map.getOrDefault(num,0)+1);
         }
         for(int num : set){
-            if(map.get(num) > 1)
-                continue;
-            if(!map.containsKey(num-1) && !map.containsKey(num+1)){
+            if(!map.containsKey(num-1) && !map.containsKey(num+1) && (map.get(num) < 2)){
                 list.add(num);
             }   
         }
