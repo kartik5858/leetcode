@@ -10,10 +10,9 @@ class Solution {
         for(int num : set){
             if(map.get(num) > 1)
                 continue;
-            if(map.containsKey(num-1) || map.containsKey(num+1)){
-                continue;
-            }else
+            if(!map.containsKey(num-1) && !map.containsKey(num+1)){
                 list.add(num);
+            }   
         }
         return list;
     }
