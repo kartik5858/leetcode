@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/kartik5858/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/kartik5858/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/kartik5858/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kartik5858/leetcode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/kartik5858/leetcode/tree/master/0371-sum-of-two-integers) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kartik5858/leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
