@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kartik5858/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3833-count-dominant-indices](https://github.com/kartik5858/leetcode/tree/master/3833-count-dominant-indices) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kartik5858/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/kartik5858/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3979-maximum-valid-pair-sum](https://github.com/kartik5858/leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Hash Table
 |  |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/kartik5858/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kartik5858/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kartik5858/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/kartik5858/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Pigeonhole Principle
 |  |
 | ------- |
