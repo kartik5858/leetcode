@@ -1,8 +1,6 @@
 class Solution {
     public String reversePrefix(String s, int k) {
         StringBuilder sb = new StringBuilder("");
-        int index = 0;
-        boolean check = true;
         if(k==s.length()){
             return sb.append(s).reverse().toString();
         }
