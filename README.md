@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/kartik5858/leetcode/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kartik5858/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/kartik5858/leetcode/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/kartik5858/leetcode/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kartik5858/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3282-reach-end-of-array-with-max-score](https://github.com/kartik5858/leetcode/tree/master/3282-reach-end-of-array-with-max-score) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kartik5858/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/kartik5858/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kartik5858/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/kartik5858/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/kartik5858/leetcode/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/kartik5858/leetcode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/kartik5858/leetcode/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3794-reverse-string-prefix](https://github.com/kartik5858/leetcode/tree/master/3794-reverse-string-prefix) |
