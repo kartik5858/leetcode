@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/kartik5858/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/kartik5858/leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/kartik5858/leetcode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
+| [1920-build-array-from-permutation](https://github.com/kartik5858/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kartik5858/leetcode/tree/master/1929-concatenation-of-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/kartik5858/leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kartik5858/leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1103-distribute-candies-to-people](https://github.com/kartik5858/leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/kartik5858/leetcode/tree/master/1518-water-bottles) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/kartik5858/leetcode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
+| [1920-build-array-from-permutation](https://github.com/kartik5858/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kartik5858/leetcode/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kartik5858/leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kartik5858/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
