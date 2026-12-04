@@ -6,6 +6,7 @@ class Solution {
             if(s.charAt(i)==s.charAt(s.length()-i-1)){
                 min = Math.min(i,min);
                 check = false;
+                break;
             }
         }
         if(check){
