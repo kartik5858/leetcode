@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartik5858/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kartik5858/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/kartik5858/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/kartik5858/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik5858/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/kartik5858/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/kartik5858/leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/kartik5858/leetcode/tree/master/0319-bulb-switcher) |
@@ -433,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 | [1534-count-good-triplets](https://github.com/kartik5858/leetcode/tree/master/1534-count-good-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kartik5858/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3833-count-dominant-indices](https://github.com/kartik5858/leetcode/tree/master/3833-count-dominant-indices) |
@@ -561,10 +564,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/kartik5858/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/kartik5858/leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Prime Factorization
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/kartik5858/leetcode/tree/master/1492-the-kth-factor-of-n) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
