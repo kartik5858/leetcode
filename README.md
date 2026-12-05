@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/kartik5858/leetcode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/kartik5858/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/kartik5858/leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/kartik5858/leetcode/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/kartik5858/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik5858/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/kartik5858/leetcode/tree/master/0383-ransom-note) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/kartik5858/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kartik5858/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/kartik5858/leetcode/tree/master/0202-happy-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kartik5858/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik5858/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/kartik5858/leetcode/tree/master/0455-assign-cookies) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kartik5858/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/kartik5858/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kartik5858/leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/kartik5858/leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/kartik5858/leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/kartik5858/leetcode/tree/master/0292-nim-game) |
@@ -597,4 +600,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/kartik5858/leetcode/tree/master/0204-count-primes) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/kartik5858/leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
