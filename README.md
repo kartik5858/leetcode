@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/kartik5858/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kartik5858/leetcode/tree/master/0739-daily-temperatures) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/kartik5858/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0789-escape-the-ghosts](https://github.com/kartik5858/leetcode/tree/master/0789-escape-the-ghosts) |
 | [0819-most-common-word](https://github.com/kartik5858/leetcode/tree/master/0819-most-common-word) |
 | [0860-lemonade-change](https://github.com/kartik5858/leetcode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/kartik5858/leetcode/tree/master/0867-transpose-matrix) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/kartik5858/leetcode/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartik5858/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0788-rotated-digits](https://github.com/kartik5858/leetcode/tree/master/0788-rotated-digits) |
+| [0789-escape-the-ghosts](https://github.com/kartik5858/leetcode/tree/master/0789-escape-the-ghosts) |
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/kartik5858/leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kartik5858/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
