@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/kartik5858/leetcode/tree/master/0397-integer-replacement) |
 | [0455-assign-cookies](https://github.com/kartik5858/leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/kartik5858/leetcode/tree/master/0561-array-partition) |
+| [0670-maximum-swap](https://github.com/kartik5858/leetcode/tree/master/0670-maximum-swap) |
 | [0860-lemonade-change](https://github.com/kartik5858/leetcode/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kartik5858/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1338-reduce-array-size-to-the-half](https://github.com/kartik5858/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/kartik5858/leetcode/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/kartik5858/leetcode/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartik5858/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0670-maximum-swap](https://github.com/kartik5858/leetcode/tree/master/0670-maximum-swap) |
 | [0788-rotated-digits](https://github.com/kartik5858/leetcode/tree/master/0788-rotated-digits) |
 | [0789-escape-the-ghosts](https://github.com/kartik5858/leetcode/tree/master/0789-escape-the-ghosts) |
 | [1025-divisor-game](https://github.com/kartik5858/leetcode/tree/master/1025-divisor-game) |
