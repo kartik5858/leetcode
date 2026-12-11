@@ -1,14 +1,8 @@
 class Solution {
     public int buyChoco(int[] prices, int money) {
-        int min1 = Integer.MAX_VALUE,min2 = Integer.MAX_VALUE;
-        for(int i = 0; i < prices.length;i++){
-            if(min1 > prices[i])
-                min1 = prices[i];
-            else if(min2>prices[i])
-                min2 = prices[i];
-        }
-        if(min1+min2>money)
+        Arrays.sort(prices);
+        if(prices[0]+prices[1] > money)
             return money;
-        return money-min1-min2;
+        return money-prices[0]-prices[1];
     }
 }
