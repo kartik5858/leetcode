@@ -1,18 +1,18 @@
 class Solution {
     public boolean checkIfPangram(String sentence) {
-        HashSet<Character> set = new HashSet<>();
-        HashSet<Character> set2 = new HashSet<>();
-        for(int i = 0; i < 26; i++){
-            set.add((char)(97+i));
-        }
+        boolean[] arr = new boolean[26];
+
         for(int i = 0; i < sentence.length(); i++){
-            set2.add(sentence.charAt(i));
+            char ch = sentence.charAt(i);
+            arr[ch - 'a'] = true;
         }
-        for(char ch : set){
-            if(!set2.contains(ch)){
+
+        for(int i = 0; i < 26; i++){
+            if(arr[i] == false){
                 return false;
             }
         }
+
         return true;
     }
 }
