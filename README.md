@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kartik5858/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kartik5858/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kartik5858/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/kartik5858/leetcode/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/kartik5858/leetcode/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/kartik5858/leetcode/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
@@ -454,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3775-reverse-words-with-same-vowel-count](https://github.com/kartik5858/leetcode/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3794-reverse-string-prefix](https://github.com/kartik5858/leetcode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kartik5858/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/kartik5858/leetcode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -487,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/kartik5858/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/kartik5858/leetcode/tree/master/3360-stone-removal-game) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/kartik5858/leetcode/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3894-traffic-signal-color](https://github.com/kartik5858/leetcode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/kartik5858/leetcode/tree/master/3959-check-good-integer) |
 ## Enumeration
 |  |
